@@ -3244,6 +3244,18 @@
 		)
 		(uuid "57f7c513-4ea6-4176-a206-df7ea1589ac7")
 	)
+	(rectangle
+		(start 15.24 132.08)
+		(end 99.06 196.85)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fe41e5a8-eb04-4f65-be4f-fb16143b5e36")
+	)
 	(text "Power Supply"
 		(exclude_from_sim no)
 		(at 23.876 17.018 0)
@@ -3254,6 +3266,28 @@
 			)
 		)
 		(uuid "6c3ebd74-3530-4531-9571-f8c7ab026c1b")
+	)
+	(text "ESD Protection\n"
+		(exclude_from_sim no)
+		(at 23.876 135.128 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(color 255 2 212 1)
+			)
+		)
+		(uuid "cf1c6e88-f15f-48ea-8333-f9bc3ed9db7f")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 23.876 135.636 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(color 255 20 218 1)
+			)
+		)
+		(uuid "d8953b97-3807-430c-a0d3-3c095a53eaee")
 	)
 	(junction
 		(at 33.02 175.26)
