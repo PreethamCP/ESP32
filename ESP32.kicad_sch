@@ -2152,6 +2152,225 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:Fiducial"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FID"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fiducial"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fiducial Marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fiducial marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Fiducial*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fiducial_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:PRTR5V0U2X"
 			(pin_names
 				(offset 0)
@@ -4456,12 +4675,6 @@
 		(uuid "d8953b97-3807-430c-a0d3-3c095a53eaee")
 	)
 	(junction
-		(at 82.55 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "04b2629d-e050-4c4c-a039-a5abc549f50a")
-	)
-	(junction
 		(at 33.02 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4472,6 +4685,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d6466e3-db69-41e9-af34-9e94b34d2427")
+	)
+	(junction
+		(at 81.28 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3babd313-2d59-473d-bd50-66c0f3829cea")
 	)
 	(junction
 		(at 72.39 27.94)
@@ -4504,16 +4723,22 @@
 		(uuid "5082ae21-3e5e-437d-9fa6-a3db7382104a")
 	)
 	(junction
+		(at 143.51 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57c776c9-470d-429d-bf64-063ddb62baca")
+	)
+	(junction
+		(at 82.55 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5eb10709-7095-4b01-8fa3-b24e59d2b643")
+	)
+	(junction
 		(at 166.37 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "648f3f5a-3929-491e-89bd-79b3d7338870")
-	)
-	(junction
-		(at 81.28 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6c29eb72-c435-475a-ac80-fa0d1e4052da")
 	)
 	(junction
 		(at 17.78 66.04)
@@ -4538,6 +4763,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "86630dde-2f2e-4895-ac31-75d1ca53808d")
+	)
+	(junction
+		(at 133.35 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8cd4f81b-3cfd-4220-88b6-9e2574135730")
+	)
+	(junction
+		(at 123.19 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba85e082-02c0-48d3-a119-e09ac524dc25")
 	)
 	(junction
 		(at 142.24 31.75)
@@ -4606,6 +4843,10 @@
 		(uuid "cb11a921-0206-4fcc-be6d-81dbc6ebd5e7")
 	)
 	(no_connect
+		(at 72.39 83.82)
+		(uuid "ce0bfa2e-10a5-48b4-923d-5f8c3ee367bf")
+	)
+	(no_connect
 		(at 72.39 76.2)
 		(uuid "d0f59dd6-db19-474a-812d-29927324f930")
 	)
@@ -4659,6 +4900,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 189.23) (xy 133.35 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04fc2b25-8e99-49e4-ad7f-f07f3a4e3be7")
+	)
+	(wire
+		(pts
 			(xy 138.43 115.57) (xy 151.13 115.57)
 		)
 		(stroke
@@ -4699,16 +4950,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 106.68) (xy 81.28 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08aed126-b296-4668-bf15-9467f32c060b")
-	)
-	(wire
-		(pts
 			(xy 119.38 76.2) (xy 119.38 77.47)
 		)
 		(stroke
@@ -4726,6 +4967,16 @@
 			(type default)
 		)
 		(uuid "0cce4346-8501-4220-9bfb-960afce0744f")
+	)
+	(wire
+		(pts
+			(xy 77.47 106.68) (xy 81.28 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d49cf1d-391c-4ca5-a51c-e2a8bcf517b6")
 	)
 	(wire
 		(pts
@@ -4836,6 +5087,16 @@
 			(type default)
 		)
 		(uuid "207123b8-89ac-4012-bc36-dd4036ca72ae")
+	)
+	(wire
+		(pts
+			(xy 133.35 190.5) (xy 143.51 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22afc9d0-f8d6-47b6-9973-c2e07f4b2a0f")
 	)
 	(wire
 		(pts
@@ -4986,6 +5247,16 @@
 			(type default)
 		)
 		(uuid "3fe71646-bf46-4b0a-9f86-869bfbf66a80")
+	)
+	(wire
+		(pts
+			(xy 152.4 189.23) (xy 152.4 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400a61db-4d59-4794-8c06-30a12e04e943")
 	)
 	(wire
 		(pts
@@ -5169,6 +5440,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 190.5) (xy 123.19 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59a2c82a-855b-4166-a5cd-87853f8e30fc")
+	)
+	(wire
+		(pts
 			(xy 181.61 135.89) (xy 194.31 135.89)
 		)
 		(stroke
@@ -5196,6 +5477,16 @@
 			(type default)
 		)
 		(uuid "5e8b49a6-6496-46aa-a5b1-3f55ce372619")
+	)
+	(wire
+		(pts
+			(xy 143.51 190.5) (xy 152.4 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eae82bb-04b2-441d-98c4-67eb6f6637d0")
 	)
 	(wire
 		(pts
@@ -5286,6 +5577,16 @@
 			(type default)
 		)
 		(uuid "69f99b35-73d3-4d78-a958-fb0d3aa8197b")
+	)
+	(wire
+		(pts
+			(xy 143.51 189.23) (xy 143.51 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cd50f77-aa84-487b-adc5-b6393a681437")
 	)
 	(wire
 		(pts
@@ -5416,6 +5717,16 @@
 			(type default)
 		)
 		(uuid "7a4e89a8-57bc-4546-a1c7-0fb5888bc2c9")
+	)
+	(wire
+		(pts
+			(xy 77.47 124.46) (xy 82.55 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d367fc4-76e1-42b1-8de7-59b7ad2def89")
 	)
 	(wire
 		(pts
@@ -5659,6 +5970,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 190.5) (xy 123.19 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af49fef2-0cd7-42f0-a78a-d22f49cc5b1e")
+	)
+	(wire
+		(pts
 			(xy 181.61 113.03) (xy 194.31 113.03)
 		)
 		(stroke
@@ -5879,6 +6200,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 189.23) (xy 123.19 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9ca4659-5bae-4119-9acf-7918e67b90bd")
+	)
+	(wire
+		(pts
 			(xy 194.31 41.91) (xy 195.58 41.91)
 		)
 		(stroke
@@ -5976,16 +6307,6 @@
 			(type default)
 		)
 		(uuid "ecb6af60-60e8-4676-a15e-9495de2abda6")
-	)
-	(wire
-		(pts
-			(xy 76.2 124.46) (xy 82.55 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed463b62-abdf-44f8-af5c-98b044e524aa")
 	)
 	(wire
 		(pts
@@ -6118,7 +6439,7 @@
 		(uuid "03570c00-b445-42ff-a2e8-a30fd643d149")
 	)
 	(label "IO13"
-		(at 189.23 102.87 0)
+		(at 194.31 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6138,7 +6459,7 @@
 		(uuid "0565d0c2-b487-4c86-a88d-644a6aa93a9e")
 	)
 	(label "IO23"
-		(at 189.23 125.73 0)
+		(at 194.31 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6158,7 +6479,7 @@
 		(uuid "10010b35-bea3-43b1-bd57-17f604fa0b70")
 	)
 	(label "IO26"
-		(at 189.23 130.81 0)
+		(at 194.31 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6168,7 +6489,7 @@
 		(uuid "168f0016-e675-47df-9e40-eb397da2d0e6")
 	)
 	(label "IO21"
-		(at 189.23 120.65 0)
+		(at 194.31 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6178,7 +6499,7 @@
 		(uuid "181a6ae5-d2d1-496c-98d2-6a5cf9d5158c")
 	)
 	(label "IO15"
-		(at 189.23 107.95 0)
+		(at 194.31 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6238,7 +6559,7 @@
 		(uuid "2099b09b-3c1c-4ba2-bdfd-4fdf944062dc")
 	)
 	(label "IO0"
-		(at 190.5 85.09 0)
+		(at 194.31 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6258,7 +6579,7 @@
 		(uuid "2234d104-7dec-4e8f-ab65-442b779bbcf7")
 	)
 	(label "IO14"
-		(at 189.23 105.41 0)
+		(at 194.31 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6268,7 +6589,7 @@
 		(uuid "22d99c48-0ce4-4470-87b4-9e06e0765c94")
 	)
 	(label "IO17"
-		(at 189.23 113.03 0)
+		(at 194.31 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6438,7 +6759,7 @@
 		(uuid "4f2a7314-6263-45ce-9ba5-9fec9a0cc6f2")
 	)
 	(label "IO4"
-		(at 190.5 95.25 0)
+		(at 194.31 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6458,7 +6779,7 @@
 		(uuid "55c27d02-13a3-422c-9e54-321f893fbcd7")
 	)
 	(label "IO5"
-		(at 190.5 97.79 0)
+		(at 194.31 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6498,7 +6819,7 @@
 		(uuid "6f1c03c0-7b5f-4a1f-8876-0725f139d2f3")
 	)
 	(label "RXD0"
-		(at 190.5 92.71 0)
+		(at 194.31 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6508,7 +6829,7 @@
 		(uuid "6f692c53-c422-459e-a38a-f63c96a3c9d1")
 	)
 	(label "IO16"
-		(at 189.23 110.49 0)
+		(at 194.31 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6528,7 +6849,7 @@
 		(uuid "7693e350-08ef-4790-a36a-bb87de3a0c0b")
 	)
 	(label "IO19"
-		(at 189.23 118.11 0)
+		(at 194.31 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6558,7 +6879,7 @@
 		(uuid "7cc42f2f-f02e-47e2-b619-8ab204d02fa4")
 	)
 	(label "IO12"
-		(at 189.23 100.33 0)
+		(at 194.31 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6628,7 +6949,7 @@
 		(uuid "91adadaf-f477-4339-acba-9675acaeb828")
 	)
 	(label "IO22"
-		(at 189.23 123.19 0)
+		(at 194.31 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6658,7 +6979,7 @@
 		(uuid "96211304-b5d3-48ca-a3eb-7afdca1e34c6")
 	)
 	(label "IO33"
-		(at 189.23 138.43 0)
+		(at 194.31 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6678,7 +6999,7 @@
 		(uuid "9a80677b-bc34-4f7d-963a-bafa74e315b6")
 	)
 	(label "IO35"
-		(at 189.23 143.51 0)
+		(at 194.31 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6708,7 +7029,7 @@
 		(uuid "aa4668da-3126-4a19-ac9a-b9045b7a0c55")
 	)
 	(label "IO32"
-		(at 189.23 135.89 0)
+		(at 194.31 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6728,7 +7049,7 @@
 		(uuid "ae0b827c-8a78-4fdc-a96f-956583953cb7")
 	)
 	(label "IO34"
-		(at 189.23 140.97 0)
+		(at 194.31 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6748,7 +7069,7 @@
 		(uuid "b4d5a07a-c704-4efb-83e9-bd1b33d3a909")
 	)
 	(label "IO2"
-		(at 190.5 90.17 0)
+		(at 194.31 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6838,7 +7159,7 @@
 		(uuid "cc6ee052-a20d-4f06-b3a8-051287892815")
 	)
 	(label "IO18"
-		(at 189.23 115.57 0)
+		(at 194.31 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6858,7 +7179,7 @@
 		(uuid "d0cf5bff-d813-4427-8a87-ccf5f4490e89")
 	)
 	(label "TXD0"
-		(at 190.5 87.63 0)
+		(at 194.31 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6868,7 +7189,7 @@
 		(uuid "d8ebf351-3a26-4b8c-94d2-c8e26f22bcd9")
 	)
 	(label "IO27"
-		(at 189.23 133.35 0)
+		(at 194.31 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6948,7 +7269,7 @@
 		(uuid "ee89d1b1-5af2-49cd-8aa3-aa160b7f0bbf")
 	)
 	(label "IO25"
-		(at 189.23 128.27 0)
+		(at 194.31 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7019,7 +7340,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 33.02 188.2648 0)
 			(hide yes)
 			(show_name no)
@@ -7255,7 +7576,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical"
 			(at 227.33 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7464,7 +7785,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
 			(at 132.08 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -7513,6 +7834,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 134.62 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d1ee5be-c587-4be5-aeda-a26aa0535767")
+		(property "Reference" "FID2"
+			(at 137.16 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 137.16 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "FID2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 119.38 81.28 180)
 		(unit 1)
@@ -7546,7 +7943,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 121.158 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -7628,7 +8025,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 27.6352 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -7708,7 +8105,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 93.98 67.818 90)
 			(hide yes)
 			(show_name no)
@@ -7751,6 +8148,82 @@
 			(project "ESP32"
 				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 148.59 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16d30f77-d5d9-4516-9f4c-3ddd59ed3068")
+		(property "Reference" "FID3"
+			(at 151.13 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 151.13 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 148.59 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 148.59 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "FID3")
 					(unit 1)
 				)
 			)
@@ -7858,7 +8331,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22uF"
 			(at 39.37 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7869,7 +8342,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 36.5252 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8028,7 +8501,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_Micro-B_Molex_47346-0001"
 			(at 39.37 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -8120,7 +8593,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 137.16 40.9448 0)
 			(hide yes)
 			(show_name no)
@@ -8268,7 +8741,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "2K"
 			(at 24.13 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8278,7 +8751,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 24.13 29.718 90)
 			(hide yes)
 			(show_name no)
@@ -8515,7 +8988,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 34.29 67.818 90)
 			(hide yes)
 			(show_name no)
@@ -8753,7 +9226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 16.002 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -8991,7 +9464,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 120.3452 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9149,7 +9622,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 86.36 126.238 90)
 			(hide yes)
 			(show_name no)
@@ -9666,7 +10139,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 194.31 40.9448 0)
 			(hide yes)
 			(show_name no)
@@ -9825,7 +10298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 22.5552 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9905,7 +10378,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 29.21 177.038 90)
 			(hide yes)
 			(show_name no)
@@ -9985,7 +10458,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
 			(at 186.69 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10143,7 +10616,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical"
 			(at 227.33 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10430,7 +10903,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 161.29 73.9648 0)
 			(hide yes)
 			(show_name no)
@@ -10510,7 +10983,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 86.36 108.458 90)
 			(hide yes)
 			(show_name no)
@@ -10553,6 +11026,164 @@
 			(project "ESP32"
 				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 123.19 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b4f380b-58d7-4e50-9a72-4bf551e0495e")
+		(property "Reference" "MH1"
+			(at 125.73 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 125.73 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 123.19 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 123.19 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0faae1f6-5eaf-4bd7-b2b1-a61bebc15c36")
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "MH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 133.35 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f516182-f113-4e15-9065-768435bc2b55")
+		(property "Reference" "MH2"
+			(at 135.89 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 135.89 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 133.35 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 133.35 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e2e28c7-395a-405c-b875-84628c454c0b")
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "MH2")
 					(unit 1)
 				)
 			)
@@ -10739,7 +11370,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22uF"
 			(at 76.2 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10750,7 +11381,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 73.3552 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10832,7 +11463,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 16.002 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -10992,7 +11623,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 20.32 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11124,6 +11755,161 @@
 			(project "ESP32"
 				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 143.51 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab39e5fc-ff4d-498c-9d80-ba87ee2da332")
+		(property "Reference" "MH3"
+			(at 146.05 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 146.05 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 143.51 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 143.51 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9662bdb5-80b2-45e0-bff3-b2586f0fabc2")
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "MH3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 121.92 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "adc16cfe-a8d6-44c9-8aea-fdd77520c07c")
+		(property "Reference" "FID1"
+			(at 124.46 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 124.46 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 121.92 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 121.92 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "FID1")
 					(unit 1)
 				)
 			)
@@ -11317,7 +12103,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 67.31 93.218 90)
 			(hide yes)
 			(show_name no)
@@ -11399,7 +12185,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 158.75 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11484,6 +12270,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 123.19 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "baf866e5-c5e9-4240-b476-03294e61334f")
+		(property "Reference" "#PWR033"
+			(at 123.19 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d76161ba-a960-49f6-9508-7e2304c965d1")
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 157.48 67.31 90)
 		(unit 1)
@@ -11515,7 +12379,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 161.29 66.3448 0)
 			(hide yes)
 			(show_name no)
@@ -11597,7 +12461,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 158.75 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -12349,7 +13213,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 93.98 70.358 90)
 			(hide yes)
 			(show_name no)
@@ -12548,6 +13412,85 @@
 			(project "ESP32"
 				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 152.4 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef650674-cebf-49eb-8b3c-a6d3b172d872")
+		(property "Reference" "MH4"
+			(at 154.94 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 154.94 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 152.4 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 152.4 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "defc97be-b652-4759-a0e5-6f3715135c74")
+		)
+		(instances
+			(project "ESP32"
+				(path "/98f3a035-203f-4a37-b59d-695e089c19a5"
+					(reference "MH4")
 					(unit 1)
 				)
 			)
