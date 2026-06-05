@@ -511,6 +511,69 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgb(255, 125, 0)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "DTR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgb(6, 25, 255)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "EN",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 0, 204)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 8,
+        "schematic_color": "rgb(46, 39, 43)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "RTS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgb(9, 92, 255)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "RXD",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(18, 250, 255)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "TXD",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(11, 255, 162)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgb(29, 255, 0)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "VBUS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
+        "schematic_color": "rgb(255, 18, 3)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -518,12 +581,53 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "VBUS",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "3V3",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB_DP"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB_DN"
+      },
+      {
+        "netclass": "TXD",
+        "pattern": "/TXD"
+      },
+      {
+        "netclass": "RXD",
+        "pattern": "/RXD"
+      },
+      {
+        "netclass": "RTS",
+        "pattern": "/RTS"
+      },
+      {
+        "netclass": "DTR",
+        "pattern": "/DTR"
+      },
+      {
+        "netclass": "EN",
+        "pattern": "/EN"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
       "idf": "",
-      "netlist": "",
+      "netlist": "./",
       "plot": "",
       "specctra_dsn": "",
       "vrml": ""
@@ -648,7 +752,7 @@
         "uuid": "98f3a035-203f-4a37-b59d-695e089c19a5"
       }
     ],
-    "used_designators": "H1-2,MH2-4,#PWR33,FID1-3",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

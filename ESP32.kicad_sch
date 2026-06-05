@@ -4811,7 +4811,7 @@
 		(uuid "0d992dc8-e096-4e6b-aed1-184c6210eae0")
 	)
 	(no_connect
-		(at 72.39 81.28)
+		(at 63.5 81.28)
 		(uuid "0f938db6-2689-4431-bf3b-20dce288d198")
 	)
 	(no_connect
@@ -4827,7 +4827,7 @@
 		(uuid "2f8ebf11-24b6-41b4-acab-30067f4abe7f")
 	)
 	(no_connect
-		(at 68.58 73.66)
+		(at 63.5 73.66)
 		(uuid "44fca17b-d795-4db7-ab0a-d25c5009788e")
 	)
 	(no_connect
@@ -4843,11 +4843,11 @@
 		(uuid "cb11a921-0206-4fcc-be6d-81dbc6ebd5e7")
 	)
 	(no_connect
-		(at 72.39 83.82)
+		(at 63.5 83.82)
 		(uuid "ce0bfa2e-10a5-48b4-923d-5f8c3ee367bf")
 	)
 	(no_connect
-		(at 72.39 76.2)
+		(at 63.5 76.2)
 		(uuid "d0f59dd6-db19-474a-812d-29927324f930")
 	)
 	(no_connect
@@ -5240,16 +5240,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 83.82) (xy 72.39 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fe71646-bf46-4b0a-9f86-869bfbf66a80")
-	)
-	(wire
-		(pts
 			(xy 152.4 189.23) (xy 152.4 190.5)
 		)
 		(stroke
@@ -5530,16 +5520,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 73.66) (xy 68.58 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63a0254c-e201-4851-8533-b31dbc52bc3e")
-	)
-	(wire
-		(pts
 			(xy 72.39 30.48) (xy 72.39 27.94)
 		)
 		(stroke
@@ -5617,16 +5597,6 @@
 			(type default)
 		)
 		(uuid "71cd10c3-b582-42b2-85cd-8ae9b5d19c37")
-	)
-	(wire
-		(pts
-			(xy 63.5 76.2) (xy 72.39 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75222e54-3757-4ee2-bc41-3e4d722a1756")
 	)
 	(wire
 		(pts
@@ -6077,16 +6047,6 @@
 			(type default)
 		)
 		(uuid "c9ca4363-b844-4001-8125-af7b9e33ce57")
-	)
-	(wire
-		(pts
-			(xy 63.5 81.28) (xy 72.39 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc9368e4-5f15-4ccc-9bfd-fc324db84782")
 	)
 	(wire
 		(pts
@@ -6678,16 +6638,6 @@
 		)
 		(uuid "3f490be8-8653-4f82-bd5e-92ffa6253e3b")
 	)
-	(label "CTS"
-		(at 68.58 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "43d45fff-2ed2-4dcf-9944-bddf912089b8")
-	)
 	(label "IO21"
 		(at 245.11 115.57 0)
 		(effects
@@ -7008,16 +6958,6 @@
 		)
 		(uuid "9ce8c6ea-39f5-4e72-ae6d-f5952508e737")
 	)
-	(label "RI"
-		(at 72.39 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9d4b3d60-3d57-45b1-bad9-4d0e0940f31e")
-	)
 	(label "IO26"
 		(at 245.11 60.96 0)
 		(effects
@@ -7108,16 +7048,6 @@
 		)
 		(uuid "c266506e-ed06-4d42-a3a9-a229163efe3c")
 	)
-	(label "DCD"
-		(at 72.39 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c5011075-e1be-495e-8ed3-65c2a8782df5")
-	)
 	(label "SD2"
 		(at 138.43 120.65 0)
 		(effects
@@ -7167,16 +7097,6 @@
 			(justify left bottom)
 		)
 		(uuid "ccb2e1e9-80bc-46da-94bf-b042bd168486")
-	)
-	(label "DSR"
-		(at 72.39 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d0cf5bff-d813-4427-8a87-ccf5f4490e89")
 	)
 	(label "TXD0"
 		(at 194.31 87.63 0)
@@ -7576,7 +7496,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x19_P2.54mm_Vertical"
 			(at 227.33 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10616,7 +10536,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x19_P2.54mm_Vertical"
 			(at 227.33 125.73 0)
 			(hide yes)
 			(show_name no)
