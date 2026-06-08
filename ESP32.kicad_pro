@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -140,8 +146,8 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
+        "min_clearance": 0.15,
+        "min_connection": 0.15,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
@@ -203,7 +209,11 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.3,
+        0.5
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +240,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -514,65 +533,73 @@
       },
       {
         "name": "3V3",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(255, 125, 0)",
         "priority": 6,
         "schematic_color": "rgb(255, 125, 0)",
+        "track_width": 0.5,
         "tuning_profile": ""
       },
       {
         "name": "DTR",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(6, 25, 255)",
         "priority": 4,
         "schematic_color": "rgb(6, 25, 255)",
+        "track_width": 0.3,
         "tuning_profile": ""
       },
       {
         "name": "EN",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(255, 0, 204)",
         "priority": 0,
         "schematic_color": "rgb(255, 0, 204)",
+        "track_width": 0.3,
         "tuning_profile": ""
       },
       {
         "name": "GND",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(46, 39, 43)",
         "priority": 8,
         "schematic_color": "rgb(46, 39, 43)",
         "tuning_profile": ""
       },
       {
         "name": "RTS",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(9, 92, 255)",
         "priority": 3,
         "schematic_color": "rgb(9, 92, 255)",
+        "track_width": 0.3,
         "tuning_profile": ""
       },
       {
         "name": "RXD",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(18, 250, 255)",
         "priority": 2,
         "schematic_color": "rgb(18, 250, 255)",
+        "track_width": 0.3,
         "tuning_profile": ""
       },
       {
         "name": "TXD",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(11, 255, 162)",
         "priority": 1,
         "schematic_color": "rgb(11, 255, 162)",
+        "track_width": 0.3,
         "tuning_profile": ""
       },
       {
         "name": "USB",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(29, 255, 0)",
         "priority": 5,
         "schematic_color": "rgb(29, 255, 0)",
+        "track_width": 0.3,
         "tuning_profile": ""
       },
       {
         "name": "VBUS",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(255, 18, 3)",
         "priority": 7,
         "schematic_color": "rgb(255, 18, 3)",
+        "track_width": 0.5,
         "tuning_profile": ""
       }
     ],
